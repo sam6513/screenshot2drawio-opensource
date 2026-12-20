@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Screenshot to Draw.io · 图转图</title>
+  <desc id="desc">截图里的采样流程变成带有控制点的可编辑节点。</desc>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#d4cfc3"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8Z" fill="#345955"/></marker>
+    <rect id="handle" width="10" height="10" x="-5" y="-5" fill="#fff" stroke="#9e4932" stroke-width="2"/>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="#f5f3ef"/>
+  <g font-family="system-ui, sans-serif" fill="#242321">
+    <text x="58" y="94" font-size="24" font-weight="600" fill="#9e4932">图转图</text>
+    <text x="54" y="165" font-size="49" font-weight="750" letter-spacing="-2">Screenshot to Draw.io</text>
+    <text x="58" y="223" font-size="26">把截图变成能改字、能连线的流程图</text>
+    <rect x="610" y="40" width="542" height="240" rx="14" fill="#fffdf9"/>
+    <rect x="610" y="40" width="542" height="240" rx="14" fill="url(#grid)"/>
+    <g fill="#ecf6f3" stroke="#345955" stroke-width="2.5">
+      <rect x="646" y="124" width="128" height="72" rx="10"/>
+      <rect x="986" y="124" width="128" height="72" rx="10"/>
+      <path d="M944 160H983" marker-end="url(#arrow)"/>
+      <path d="M774 160H813" marker-end="url(#arrow)"/>
+      <rect x="816" y="124" width="128" height="72" rx="10" fill="#fcf0e9" stroke="#9e4932"/>
+    </g>
+    <g font-size="23" text-anchor="middle" font-weight="600">
+      <text x="710" y="168">现场采样</text><text x="880" y="168">样品交接</text><text x="1050" y="168">实验检测</text>
+    </g>
+    <g stroke="#9e4932" stroke-dasharray="5 4" fill="none"><path d="M808 116H952V204H808Z"/></g>
+    <use href="#handle" x="808" y="116"/><use href="#handle" x="952" y="116"/>
+    <use href="#handle" x="808" y="204"/><use href="#handle" x="952" y="204"/>
+    <path d="M922 180L927 218 936 208 947 227 955 222 944 204 958 202Z" fill="#242321" stroke="#fff" stroke-width="2"/>
+  </g>
+</svg>

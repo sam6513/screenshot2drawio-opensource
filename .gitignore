@@ -1,0 +1,16 @@
+.env*
+!.env.example
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+dist/
+data/
+*.db*
+*.sqlite*
+*.log
+.DS_Store
+.codegraph/
+gitleaks

@@ -1,0 +1,15 @@
+**
+!backend/*.py
+!backend/*.txt
+!backend/*.cjs
+!backend/package*.json
+!web/package*.json
+!web/tsconfig.json
+!web/index.html
+!web/src/
+!web/src/**
+**/node_modules
+**/__pycache__
+**/tests
+**/dist
+**/.env*
